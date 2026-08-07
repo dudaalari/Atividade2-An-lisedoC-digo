@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🧪 Fundamentos de Teste de Software
+# 🖥️ Fundamentos de Teste de Software
 
 Estudo acadêmico sobre os conceitos essenciais de **Qualidade de Software (QA)**, abordando tipos de testes, níveis da pirâmide de testes e análise prática de código em Python.
 
