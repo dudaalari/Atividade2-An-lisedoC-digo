@@ -6,10 +6,6 @@
 
 Estudo acadêmico sobre os conceitos essenciais de **Qualidade de Software (QA)**, abordando tipos de testes, níveis da pirâmide de testes e análise prática de código em Python.
 
-![Status](https://img.shields.io/badge/Status-Concluído-success?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge)
-![QA](https://img.shields.io/badge/QA-Teste%20de%20Software-orange?style=for-the-badge)
-
 </div>
 
 ---
